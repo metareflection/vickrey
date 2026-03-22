@@ -74,7 +74,3 @@ properties are fundamentally relational.
   the ordered algebra (`Mathlib.Algebra.Order.Group.Defs`), finset lattice
   operations (`Mathlib.Data.Finset.Lattice.Fold`), and fintype
   infrastructure used throughout.
-
-## License
-
-Apache 2.0
